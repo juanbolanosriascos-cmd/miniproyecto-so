@@ -10,6 +10,11 @@ Integra **7 contenedores aislados** sobre una red interna (`lab_net`), una aplic
 
 ---
 
+## Informe y evidencias
+
+- Informe técnico IEEE (E4) en [Word editable](docs/E4_INFORME_TECNICO_IEEE.docx) y [PDF](docs/E4_INFORME_TECNICO_IEEE.pdf).
+- [Evidencias de monitoreo (E5)](docs/E5_EVIDENCIAS_MONITOREO_DETALLADO.pdf) y [registros por escenario](docs/evidencias/).
+
 ## Arquitectura del entorno (7 servicios)
 
 ```text
@@ -92,9 +97,12 @@ Aplicación de escritorio en **Python + PySide6 (Qt6 + QtWebEngine)** estructura
 ## Estructura del repositorio
 
 ```text
-univalle-docker-entorno/
+miniproyecto-so/
 ├── .vscode/                      # Configuración local del editor (ignorada en Git)
 ├── docs/                         # Documentación, capturas y evidencias E5
+│   ├── E4_INFORME_TECNICO_IEEE.docx
+│   ├── E4_INFORME_TECNICO_IEEE.pdf
+│   ├── E5_EVIDENCIAS_MONITOREO_DETALLADO.pdf
 │   ├── GUIA_TECNICA.md
 │   ├── GUIA_EXPOSICION_Y_OPERACION.pdf
 │   ├── capturas/
@@ -133,19 +141,17 @@ univalle-docker-entorno/
 
 ### Instalación y despliegue
 
-```bash
-# 1. Clonar el repositorio
-git clone https://github.com/Herreron/univalle-docker-entorno.git
-cd univalle-docker-entorno
+Abre una terminal en la carpeta que contiene `docker-compose.yml`. Si ya tienes un archivo `.env`, conserva su configuración y continúa en el paso 2.
 
-# 2. Crear .env a partir de la plantilla y ajustar credenciales/tokens
+```bash
+# 1. Crear el archivo de configuración y definir las contraseñas y el token en .env
 cp .env.example .env
 chmod 600 .env
 
-# 3. Construir y levantar los 7 contenedores
+# 2. Construir y levantar los 7 contenedores
 docker compose up -d --build
 
-# 4. Verificar que todos los contenedores estén activos
+# 3. Verificar que todos los contenedores estén activos
 docker ps --format 'table {{.Names}}\t{{.Status}}\t{{.Ports}}'
 ```
 
