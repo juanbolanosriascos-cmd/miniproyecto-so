@@ -12,8 +12,10 @@ Integra **7 contenedores aislados** sobre una red interna (`lab_net`), una aplic
 
 ## Informe y evidencias
 
-- Informe técnico IEEE (E4) en [Word editable](docs/E4_INFORME_TECNICO_IEEE.docx) y [PDF](docs/E4_INFORME_TECNICO_IEEE.pdf).
-- [Evidencias de monitoreo (E5)](docs/E5_EVIDENCIAS_MONITOREO_DETALLADO.pdf) y [registros por escenario](docs/evidencias/).
+- Informe técnico IEEE (E4) con las 35 capturas y el índice de evidencias en [Word editable](docs/E4_INFORME_TECNICO_IEEE.docx) y [PDF](docs/E4_INFORME_TECNICO_IEEE.pdf).
+- [Anexos de monitoreo y configuración (E5)](docs/E5_EVIDENCIAS_MONITOREO_DETALLADO.pdf). El anexo A reúne las pruebas de carga y el anexo B documenta la configuración inicial de Docker.
+
+El índice enlaza los [42 registros de texto por escenario](docs/evidencias/). También se pueden abrir sin conexión desde el panel de archivos adjuntos de ambos PDF.
 
 ## Arquitectura del entorno (7 servicios)
 
